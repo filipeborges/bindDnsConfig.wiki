@@ -1,5 +1,3 @@
-#Redundância de Servidores
-
 No processo de registro de um domínio, normalmente, é necessário que se informe o endereço de pelo menos dois servidores DNS, um primário e um secundário. Isso é necessário para se obter redundância, dessa forma, em situações onde o servidor primário esteja fora do ar ou com problemas para responder, o servidor secundário passa a atuar no processo. 
 
 Ao se configurar manualmente servidores DNS, o arquivo de configuração do domínio possui campos importantes referentes a interação entre o servidor primário e secundário. 
