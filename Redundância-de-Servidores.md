@@ -4,7 +4,7 @@ No processo de registro de um domínio, normalmente, é necessário que se infor
 
 Ao se configurar manualmente servidores DNS, o arquivo de configuração do domínio possui campos importantes referentes a interação entre o servidor primário e secundário. 
 
-(Para detalhes do processo de configuração visitar: https://github.com/filipeborges/bindDnsConfig/blob/master/README.md)
+Para detalhes do processo de configuração visitar: https://github.com/filipeborges/bindDnsConfig/blob/master/README.md
 
 1. Valor numerico que deve ser incrementado a cada vez que este arquivo for alterado. O servidor secundário utilizar esse valor para saber quando deve realizar uma atualização afim de manter o sincronismo com servidor primário.
 2. Tempo que o servidor secundario deve esperar até perguntar ao servidor primario se houve alteração no arquivo da zona.
