@@ -1,1 +1,1 @@
-#Administração de Privilégios 
+Tendo em vista possíveis ataques que servidores DNS podem vir a sofrer, é importante realizar a administração dos níveis de acesso nos quais o software servidor DNS é executado, visando minimizar os privilégios de acesso.
