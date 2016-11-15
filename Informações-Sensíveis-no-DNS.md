@@ -10,4 +10,4 @@ Servidores DNS podem ainda fornecer um registro com a versão do serviço de DNS
 1. Bloquear toda e qualquer consulta desta natureza, originada na rede interna ou externa;
 2. Permitir que este tipo de consulta seja realizada apenas partindo da rede interna ou de IPs específicos, como da máquina do administrador ou do próprio servidor de DNS (localhost);
 3. Alterar o conteúdo da string enviada como resultado da consulta, para por exemplo uma string vazia ("");
-4. Gerar registros de eventos (logs) para todas as consultas desta natureza
+4. Gerar registros de eventos (logs) para todas as consultas desta natureza;
