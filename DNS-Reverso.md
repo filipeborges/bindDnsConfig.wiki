@@ -4,7 +4,7 @@ O DNS reverso opera sobre o DNS convencional, por conta disso os projetistas de 
 
 Toda rede sendo mapeada em uma zona reversa deve fazer parte do domínio in-addr.arpa. Caso desejassemos criar uma zona reversa para todos os IPs dentro da rede 192.168.0.xxx/24, a zona reversa deveria ser declarada da seguinte forma: "0.168.192.in-addr.arpa". A figura abaixo ilustra como esta hierarquia dentro da zona reversa funciona. 
 
-(INSERIR FIGURA)
+![in-addr-arpa-hierarchy](https://github.com/filipeborges/bindDnsConfig/blob/master/Assets/in_addr_arpa.png)
 
 Com o IP invertido podemos ler o nome de domínio da esquera para a direita, o que mostra que no caso da zona "0.168.192.in-addr.arpa", "192" seria um subdomínio de "in-addr", "168" seria um subdomínio de "192", "0" seria um subdomínio de "168", e os IPs dos Hosts da rede seriam subdomínios de "0", o que esta implicitamente representado na figura acima.
 
